@@ -1,0 +1,48 @@
+{
+  "version": "1.0.0",
+  "updated": "2026-04-01",
+  "sources": ["community", "phishtank", "openphish"],
+  "threats": [
+    {
+      "domain": "malicious-site.com",
+      "risk": "CRITICAL",
+      "reason": "Known phishing site",
+      "reported": "2026-04-01",
+      "reports": 1
+    },
+    {
+      "domain": "scam-crypto.net",
+      "risk": "HIGH",
+      "reason": "Cryptocurrency scam",
+      "reported": "2026-04-01",
+      "reports": 1
+    },
+    {
+      "domain": "fake-bank.org",
+      "risk": "CRITICAL",
+      "reason": "Banking credential theft",
+      "reported": "2026-04-01",
+      "reports": 1
+    }
+  ],
+  "patterns": [
+    {
+      "regex": "bit\\.ly\\/[a-z0-9]+scam",
+      "flags": "i",
+      "risk": "MEDIUM",
+      "reason": "Suspicious shortened URL pattern"
+    },
+    {
+      "regex": "free.*crypto.*[0-9]+btc",
+      "flags": "i",
+      "risk": "HIGH",
+      "reason": "Crypto giveaway scam pattern"
+    },
+    {
+      "regex": "free.*money|win.*prize|click.*here|limited.*time",
+      "flags": "i",
+      "risk": "HIGH",
+      "reason": "Common scam phrases detected"
+    }
+  ]
+}
